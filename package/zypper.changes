@@ -1,4 +1,14 @@
 -------------------------------------------------------------------
+Tue Dec  8 16:13:08 CET 2026 - bzeller@suse.de
+
+- Handle repo alias conflicts when refreshing a service
+  (bsc#1241466, bsc#1258218)
+  If a local repository uses an alias that a service wants to add,
+  zypper stopped with "Unexpected exception". Now it names the
+  conflicting repo file, so the user can fix the setup.
+- version 1.14.103
+
+-------------------------------------------------------------------
 Mon Oct 26 12:39:57 CET 2026 - bzeller@suse.de
 
 - list-patches: Show issue numbers that were not found
