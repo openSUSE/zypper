@@ -5,11 +5,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 15:03+0200\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
 "PO-Revision-Date: 2026-10-05 16:13+0000\n"
 "Last-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\n"
-"Language-Team: Slovak <https://l10n.opensuse.org/projects/zypper/master/sk/>"
-"\n"
+"Language-Team: Slovak <https://l10n.opensuse.org/projects/zypper/master/sk/"
+">\n"
 "Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -4706,7 +4706,7 @@ msgstr "Pre získanie zoznamu definovaných služieb použite príkaz '%s'."
 msgid "Refreshing service '%s'."
 msgstr "Obnovenie služby '%s'."
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr "Problém pri načítaní indexu repozitárov zo služby '%s':"
@@ -4717,16 +4717,30 @@ msgstr "Problém pri načítaní indexu repozitárov zo služby '%s':"
 msgid "Skipping service '%s' because of the above error."
 msgstr "Vynechávam službu '%s' kvôli vyššie uvedenej chybe."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
 msgstr "Prosím, overte, či je zadaná URI adresa platná a prístupná."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Odstraňujem službu '%s':"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "Služba '%s' bola odstránená."

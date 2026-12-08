@@ -8,11 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: @PACKAGE@\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 15:03+0200\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
 "PO-Revision-Date: 2026-10-05 16:13+0000\n"
 "Last-Translator: David Medina <medipas@gmail.com>\n"
-"Language-Team: Catalan <https://l10n.opensuse.org/projects/zypper/master/ca/>"
-"\n"
+"Language-Team: Catalan <https://l10n.opensuse.org/projects/zypper/master/ca/"
+">\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -4662,7 +4662,7 @@ msgstr "Feu servir %s per obtenir una llista dels serveis definits."
 msgid "Refreshing service '%s'."
 msgstr "Refrescant el servei %s."
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr "Error en obtenir el fitxer d'índex del repositori per al servei %s:"
@@ -4673,16 +4673,30 @@ msgstr "Error en obtenir el fitxer d'índex del repositori per al servei %s:"
 msgid "Skipping service '%s' because of the above error."
 msgstr "Se salta el servei %s a causa de l'error anterior."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
 msgstr "Comproveu si l'URI especificat és accessible."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Suprimint el servei %s:"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "El servei %s s'ha suprimit."

@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper.el\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 15:03+0200\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
 "PO-Revision-Date: 2026-10-26 00:12+0000\n"
 "Last-Translator: Efstathios Iosifidis <eiosifidis@gmail.com>\n"
 "Language-Team: Greek <https://l10n.opensuse.org/projects/zypper/master/el/>\n"
@@ -184,9 +184,9 @@ msgid ""
 "For debugging output specify this option twice. 'zypper -vv ref' for example "
 "will show the mirrors used to download the metadata."
 msgstr ""
-"Για έξοδο αποσφαλμάτωσης καθορίστε αυτήν την επιλογή δύο φορές. Το 'zypper -"
-"vv ref' για παράδειγμα θα εμφανίσει τα είδωλα (mirrors) που χρησιμοποιήθηκαν "
-"για τη λήψη των μεταδεδομένων."
+"Για έξοδο αποσφαλμάτωσης καθορίστε αυτήν την επιλογή δύο φορές. Το 'zypper "
+"-vv ref' για παράδειγμα θα εμφανίσει τα είδωλα (mirrors) που "
+"χρησιμοποιήθηκαν για τη λήψη των μεταδεδομένων."
 
 #. translators: --color / --no-color
 #: src/Config.cc:320
@@ -4772,7 +4772,7 @@ msgstr ""
 msgid "Refreshing service '%s'."
 msgstr "Ανανέωση της υπηρεσίας '%s'."
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr ""
@@ -4785,16 +4785,30 @@ msgstr ""
 msgid "Skipping service '%s' because of the above error."
 msgstr "Παράβλεψη της υπηρεσίας '%s' λόγω του παραπάνω σφάλματος."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
 msgstr "Ελέγξτε αν το URI είναι έγκυρο και προσβάσιμο."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Αφαίρεση της υπηρεσίας '%s':"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "Η υπηρεσία '%s' έχει αφαιρεθεί."
@@ -7274,7 +7288,8 @@ msgstr "αποτυχία του waitpid για το %1% (%2%)"
 #: src/utils/RunCommand.h:168
 #, boost-format
 msgid "waitpid for %1% returns unexpected pid %2% while waiting for %3%"
-msgstr "το waitpid για το %1% επέστρεψε απροσδόκητο pid %2% ενώ περίμενε το %3%"
+msgstr ""
+"το waitpid για το %1% επέστρεψε απροσδόκητο pid %2% ενώ περίμενε το %3%"
 
 #. translators: %1% - command name or path
 #. translators: %2% - signal number

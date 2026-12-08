@@ -17,11 +17,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 15:03+0200\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
 "PO-Revision-Date: 2026-11-27 19:13+0000\n"
 "Last-Translator: Victor hck <victorhck@opensuse.org>\n"
-"Language-Team: Spanish <https://l10n.opensuse.org/projects/zypper/master/es/>"
-"\n"
+"Language-Team: Spanish <https://l10n.opensuse.org/projects/zypper/master/es/"
+">\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -4740,7 +4740,7 @@ msgstr "Utilice '%s' para obtener la lista de los servicios definidos."
 msgid "Refreshing service '%s'."
 msgstr "Actualizando el servicio '%s'."
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr "Problema al obtener el índice del repositorio para el servicio '%s':"
@@ -4751,16 +4751,30 @@ msgstr "Problema al obtener el índice del repositorio para el servicio '%s':"
 msgid "Skipping service '%s' because of the above error."
 msgstr "Se va a omitir el servicio '%s' debido al error anterior."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
 msgstr "Compruebe que el URI es válido y que se puede acceder a él."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Eliminando el servicio '%s':"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "Se ha eliminado el servicio '%s'."

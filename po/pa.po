@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper.pa\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 15:03+0200\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
 "PO-Revision-Date: 2025-07-22 12:48+0000\n"
 "Last-Translator: Julia Faltenbacher <julia.faltenbacher@suse.com>\n"
 "Language-Team: Punjabi <https://l10n.opensuse.org/projects/zypper/master/pa/"
@@ -4352,7 +4352,7 @@ msgstr "ਦਿੱਤੀਆਂ ਰਿਪੋਜ਼ਟਰੀਆਂ ਦੀ ਲਿਸ
 msgid "Refreshing service '%s'."
 msgstr "'%s' ਤਾਜ਼ਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, fuzzy, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr "ਦਿੱਤੇ URL ਤੋਂ ਰਿਪੋਜ਼ਟਰੀ ਡਾਟਾ ਟਰਾਂਸਫਰ ਕਰਨ ਦੌਰਾਨ ਸਮੱਸਿਆ:"
@@ -4363,17 +4363,31 @@ msgstr "ਦਿੱਤੇ URL ਤੋਂ ਰਿਪੋਜ਼ਟਰੀ ਡਾਟਾ �
 msgid "Skipping service '%s' because of the above error."
 msgstr "ਰਿਪੋਜ਼ਟਰੀ '%s' ਉੱਤੇ ਦਿੱਤੀ ਗਲਤੀ ਕਰਕੇ ਛੱਡੀ ਜਾ ਰਹੀ ਹੈ।"
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 #, fuzzy
 msgid "Check if the URI is valid and accessible."
 msgstr "ਚੈੱਕ ਕਰੋ ਕਿ ਕੀ URL ਅਸੈੱਸਬਲ ਹੈ।"
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, fuzzy, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "ਰਿਪੋਜ਼ਟਰੀ '%s' ਹਟਾਈ ਜਾ ਰਹੀ ਹੈ।"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, fuzzy, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "ਰਿਪੋਜ਼ਟਰੀ %s ਨੂੰ ਹਟਾਇਆ।"

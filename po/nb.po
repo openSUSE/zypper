@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 15:03+0200\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
 "PO-Revision-Date: 2026-02-08 15:04+0000\n"
 "Last-Translator: Terje Berg-Hansen <terje@itfakultetet.no>\n"
 "Language-Team: Norwegian Bokmål <https://l10n.opensuse.org/projects/zypper/"
@@ -4408,7 +4408,7 @@ msgstr "Bruk %s for å vise listen over definerte tjenester."
 msgid "Refreshing service '%s'."
 msgstr "Oppdaterer tjenesten '%s'."
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr "Feil under henting av pakkebrønnindeksfil for tjenesten '%s':"
@@ -4419,16 +4419,30 @@ msgstr "Feil under henting av pakkebrønnindeksfil for tjenesten '%s':"
 msgid "Skipping service '%s' because of the above error."
 msgstr "Hopper over tjenesten '%s' på grunn av feilen ovenfor."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
 msgstr "Kontroller om URI-en er gyldig og tilgjengelig."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Fjerner tjenesten '%s':"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "Tjenesten '%s' er fjernet."

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 15:03+0200\n"
+"POT-Creation-Date: 2026-11-26 10:03+0100\n"
 "PO-Revision-Date: 2025-07-22 12:48+0000\n"
 "Last-Translator: Julia Faltenbacher <julia.faltenbacher@suse.com>\n"
 "Language-Team: English (United Kingdom) <https://l10n.opensuse.org/projects/"
@@ -4392,7 +4392,7 @@ msgstr "Use 'zypper repos' to get the list of defined repositories."
 msgid "Refreshing service '%s'."
 msgstr "Refreshing '%s'"
 
-#: src/commands/services/common.cc:193 src/commands/services/common.cc:203
+#: src/commands/services/common.cc:193 src/commands/services/common.cc:217
 #, fuzzy, c-format, boost-format
 msgid "Problem retrieving the repository index file for service '%s':"
 msgstr "Error reading repository description file for '%s'."
@@ -4403,17 +4403,31 @@ msgstr "Error reading repository description file for '%s'."
 msgid "Skipping service '%s' because of the above error."
 msgstr "Skipping repository '%s' because of the above error."
 
-#: src/commands/services/common.cc:205
+#: src/commands/services/common.cc:207
+#, c-format, boost-format
+msgid ""
+"The existing repository is defined in '%s'. Rename or remove it if the "
+"service should manage this repository."
+msgstr ""
+
+#: src/commands/services/common.cc:209
+#, c-format, boost-format
+msgid ""
+"Service '%s' can not add repository '%s' because a repository with the same "
+"alias already exists."
+msgstr ""
+
+#: src/commands/services/common.cc:219
 #, fuzzy
 msgid "Check if the URI is valid and accessible."
 msgstr "Please, check whether the specified URL is accessible."
 
-#: src/commands/services/common.cc:216
+#: src/commands/services/common.cc:230
 #, fuzzy, c-format, boost-format
 msgid "Removing service '%s':"
 msgstr "Removing repository '%s'"
 
-#: src/commands/services/common.cc:219
+#: src/commands/services/common.cc:233
 #, fuzzy, c-format, boost-format
 msgid "Service '%s' has been removed."
 msgstr "Repository %s has been removed."
