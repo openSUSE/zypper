@@ -6,7 +6,14 @@ function errexit() {
   exit 1
 }
 
-test -d "../.git" || errexit "Not a git repository"
+function currentBranch()
+{ git rev-parse --abbrev-ref HEAD; }
+
+# Works in a standalone checkout and as a git submodule (where .git is a file).
+git rev-parse --is-inside-work-tree >/dev/null 2>&1 || errexit "Not a git repository"
+test "$(currentBranch)" == "master"	|| errexit "Not on master branch."
+test "$(basename "$PWD")" == "po"	|| errexit "Cd to the po directory."
+
 test "$(git status --porcelain 2>/dev/null| grep '^[^ !?]' | wc -l)" == 0 || errexit "Index not clean: wont't commit"
 
 BINDIR="${1}"

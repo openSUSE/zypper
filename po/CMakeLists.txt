@@ -64,7 +64,7 @@ ADD_CUSTOM_TARGET( ${ZYPPER_TARGET_PREFIX}translations ALL
 ADD_CUSTOM_TARGET( ${ZYPPER_TARGET_PREFIX}potfile_update
   COMMAND ./PotfileDiff.sh ${SOURCE_POT_FILE} ${POT_FILE} -q || ./PotfileUpadte.sh ${CMAKE_CURRENT_BINARY_DIR}
   WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
-  DEPENDS translations
+  DEPENDS ${ZYPPER_TARGET_PREFIX}translations
   COMMENT "Checking for uncommitted changes to the .pot file..."
 )
 
