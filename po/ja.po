@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 10:03+0100\n"
-"PO-Revision-Date: 2026-10-06 07:06+0000\n"
+"PO-Revision-Date: 2026-12-09 07:14+0000\n"
 "Last-Translator: Yasuhiko Kamata <belphegor@belbel.or.jp>\n"
-"Language-Team: Japanese <https://l10n.opensuse.org/projects/zypper/master/ja/"
-">\n"
+"Language-Team: Japanese <https://l10n.opensuse.org/projects/zypper/master/"
+"ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.10\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src/Command.cc:93
 msgid "Invalid command"
@@ -4554,6 +4554,8 @@ msgid ""
 "The existing repository is defined in '%s'. Rename or remove it if the "
 "service should manage this repository."
 msgstr ""
+"既存のリポジトリが '%s' 内に設定されています。サービス側で本リポジトリを管理"
+"する必要がある場合は、名前変更または削除を行ってください。"
 
 #: src/commands/services/common.cc:209
 #, c-format, boost-format
@@ -4561,6 +4563,8 @@ msgid ""
 "Service '%s' can not add repository '%s' because a repository with the same "
 "alias already exists."
 msgstr ""
+"サービス '%s' がリポジトリ '%s' を追加しようとしましたが、できませんでした。"
+"同じ名前のリポジトリが既に存在しているためです。"
 
 #: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
