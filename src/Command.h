@@ -82,6 +82,7 @@ struct ZypperCommand
   static const ZypperCommand SHELL;
   static const ZypperCommand SHELL_QUIT;
   static const ZypperCommand MOO;
+  static const ZypperCommand PINEAPPLE;
 
   static const ZypperCommand CONFIGTEST;
 
@@ -170,7 +171,8 @@ struct ZypperCommand
     ADD_LOCALE_e,
     REMOVE_LOCALE_e,
 
-    NEEDS_REBOOTING_e
+    NEEDS_REBOOTING_e,
+    PINEAPPLE_e
   };
 
   using CmdFactory = std::function<ZypperBaseCommandPtr ()>;
