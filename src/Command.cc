@@ -172,6 +172,7 @@ namespace
       makeCmd<ConfigTestCmd> ( ZypperCommand::CONFIGTEST_e , "HIDDEN", { "configtest" } ),
       makeCmd<ShellQuitCmd> ( ZypperCommand::SHELL_QUIT_e , std::string(), { "quit", "exit", "\004" } ),
       makeCmd<MooCmd> ( ZypperCommand::MOO_e , std::string(), { "moo" } ),
+      makeCmd<PineappleCmd> ( ZypperCommand::PINEAPPLE_e , std::string(), { "pineapple" } ),
       std::make_tuple ( ZypperCommand::NONE_e, std::string(), std::vector< const char *>{ "none", ""}, ZypperCommand::CmdFactory( voidCmd ) )
     };
 
@@ -253,6 +254,7 @@ DEF_ZYPPER_COMMAND( HELP );
 DEF_ZYPPER_COMMAND( SHELL );
 DEF_ZYPPER_COMMAND( SHELL_QUIT );
 DEF_ZYPPER_COMMAND( MOO );
+DEF_ZYPPER_COMMAND( PINEAPPLE );
 
 DEF_ZYPPER_COMMAND( RUG_PATCH_INFO );
 DEF_ZYPPER_COMMAND( RUG_PATTERN_INFO );
