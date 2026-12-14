@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 10:03+0100\n"
-"PO-Revision-Date: 2026-10-23 18:13+0000\n"
+"PO-Revision-Date: 2026-12-14 12:14+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/zypper/master/"
 "id/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/Command.cc:93
 msgid "Invalid command"
@@ -4573,6 +4573,8 @@ msgid ""
 "The existing repository is defined in '%s'. Rename or remove it if the "
 "service should manage this repository."
 msgstr ""
+"Repositori yang sudah ada didefinisikan di '%s'. Ubah namanya atau hapus "
+"jika layanan tersebut yang seharusnya mengelola repositori ini."
 
 #: src/commands/services/common.cc:209
 #, c-format, boost-format
@@ -4580,6 +4582,8 @@ msgid ""
 "Service '%s' can not add repository '%s' because a repository with the same "
 "alias already exists."
 msgstr ""
+"Layanan '%s' tidak dapat menambahkan repositori '%s' karena repositori "
+"dengan alias yang sama sudah ada."
 
 #: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
