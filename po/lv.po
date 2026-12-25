@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 10:03+0100\n"
-"PO-Revision-Date: 2026-12-25 18:48+0000\n"
+"PO-Revision-Date: 2026-12-25 18:50+0000\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://l10n.opensuse.org/projects/zypper/master/lv/>"
 "\n"
@@ -5408,7 +5408,7 @@ msgstr "Interaktīvs"
 
 #: src/info.cc:557
 msgid "Required"
-msgstr "Pieprasīts"
+msgstr "Nepieciešams"
 
 #: src/info.cc:557 src/search.cc:243
 msgid "Recommended"
@@ -5528,7 +5528,7 @@ msgstr "Pieprasīts"
 
 #: src/locales.cc:70
 msgid "Fallback"
-msgstr "Atkāpšanās"
+msgstr "Rezerves"
 
 #: src/locales.cc:72 src/repos.cc:133 src/repos.cc:161
 msgid "No"
