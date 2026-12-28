@@ -13,8 +13,8 @@ msgstr ""
 "Project-Id-Version: zypper\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-26 10:03+0100\n"
-"PO-Revision-Date: 2026-06-25 11:12+0000\n"
-"Last-Translator: Grace Yu <grace.yu@excel-gits.com>\n"
+"PO-Revision-Date: 2026-12-28 12:14+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Taiwan) <https://l10n.opensuse.org/projects/zypper/"
 "master/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.6.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: src/Command.cc:93
 msgid "Invalid command"
@@ -233,7 +233,7 @@ msgstr "使用不同的套件庫定義檔 目錄。"
 #. translators: --servicesd-dir <DIR>
 #: src/Config.cc:401
 msgid "Use alternative services definition file directory."
-msgstr ""
+msgstr "使用替代服務的定義檔目錄。"
 
 #. translators: --cache-dir, -C <DIR>
 #: src/Config.cc:416
@@ -4244,7 +4244,7 @@ msgstr "選取與指定字串相符的問題。"
 #: src/commands/selectpatchoptionset.cc:65
 #, boost-format
 msgid "Category filter '%1%' implies --with-optional."
-msgstr ""
+msgstr "類別篩選器 '%1%' 表示使用 --with-optional 選項。"
 
 #: src/commands/services/add.cc:53
 #, boost-format
@@ -4321,14 +4321,14 @@ msgstr "由於上述錯誤，正在跳過服務 '%s'。"
 msgid ""
 "The existing repository is defined in '%s'. Rename or remove it if the "
 "service should manage this repository."
-msgstr ""
+msgstr "現有的儲存庫定義於 '%s' 中。若需由該服務管理此儲存庫，請將其重新命名或移除。"
 
 #: src/commands/services/common.cc:209
 #, c-format, boost-format
 msgid ""
 "Service '%s' can not add repository '%s' because a repository with the same "
 "alias already exists."
-msgstr ""
+msgstr "服務 '%s' 無法新增儲存庫 '%s'，因為已經存在一個具有相同別名的儲存庫。"
 
 #: src/commands/services/common.cc:219
 msgid "Check if the URI is valid and accessible."
@@ -6576,7 +6576,7 @@ msgstr "已找到以下修補程式之修補程式描述中的相符項："
 
 #: src/update.cc:1045
 msgid "No matches found for the following issue numbers:"
-msgstr ""
+msgstr "未找到與以下期號相符的結果："
 
 #: src/update.cc:1106
 #, c-format, boost-format
